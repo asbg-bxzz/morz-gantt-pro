@@ -1,0 +1,13 @@
+{
+  "id": "morz-gantt-pro",
+  "name": "Advanced Gantt",
+  "nameI18n": { "zh": "高级甘特图" },
+  "version": "0.1.0",
+  "description": "Advanced Gantt charts with milestones, dependencies, progress, zoom and a dedicated view",
+  "descriptionI18n": { "zh": "支持里程碑、依赖、进度、缩放与独立视图的高级甘特图" },
+  "category": "visualization",
+  "author": "WorkBuddy",
+  "sdk": 1,
+  "minAppVersion": "0.3.15",
+  "permissions": ["workspace", "views", "settings", "editor:insert"]
+}
